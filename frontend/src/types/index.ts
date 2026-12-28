@@ -1,0 +1,10 @@
+export type Level = 'Beginner' | 'Intermediate' | 'Advanced'
+export type MessageData = {role: 'user' | 'assistant'; content: string}
+export type Conversation = {id:number; title:string; updated_at:string; messages?:MessageData[]}
+export type Note = {id:number; subject:string; topic:string; format:string; content:string; created_at:string}
+export type Question = {question:string; options:string[]; correct?:number; explanation?:string}
+export type Quiz = {quiz_id:string; questions:Question[]}
+export type Attempt = {id:number; topic:string; difficulty:string; total_questions:number; correct_answers:number; score:number; attempted_at:string; data:{questions:Question[]; answers:(number|null)[]}}
+export type Stats = {chats:number; notes:number; quizzes:number; average:number}
+export type Activity = {kind:'chat'|'note'|'quiz'; title:string; date:string; id:number}
+export type Profile = {name:string; email:string}

@@ -1,0 +1,194 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [5 0 R 7 0 R 9 0 R 11 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3077 >>
+stream
+0.08 0.16 0.26 rg
+0 738 612 54 re f
+1 1 1 rg BT /F1 13 Tf 1 0 0 1 42 758 Tm (DOCKER  /  QUICK REFERENCE) Tj ET
+0.12 0.18 0.25 rg BT /F1 23 Tf 1 0 0 1 42 708 Tm (Docker CLI reference) Tj ET
+0.92 0.95 0.97 rg 42 669 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 676 Tm (docker ps) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 653 Tm (Lists running containers.) Tj ET
+0.92 0.95 0.97 rg 42 622 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 629 Tm (docker ps -a) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 606 Tm (Lists all containers, including stopped ones.) Tj ET
+0.92 0.95 0.97 rg 42 575 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 582 Tm (docker pull [image]:[tag]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 559 Tm (Downloads an image from a registry.) Tj ET
+0.92 0.95 0.97 rg 42 528 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 535 Tm (docker images) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 512 Tm (Lists locally available images.) Tj ET
+0.92 0.95 0.97 rg 42 481 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 488 Tm (docker run [image]:[tag]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 465 Tm (Creates and starts a container from an image.) Tj ET
+0.92 0.95 0.97 rg 42 434 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 441 Tm (docker run -d [image]:[tag]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 418 Tm (Runs a container in the background.) Tj ET
+0.92 0.95 0.97 rg 42 387 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 394 Tm (docker run -d -p [host_port]:[container_port] [image]:[tag]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 371 Tm (Runs in the background and publishes a container port to the host.) Tj ET
+0.92 0.95 0.97 rg 42 340 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 347 Tm (docker run --name [name] -d -p [host_port]:[container_port] [image]:[tag]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 324 Tm (Assigns a container name and publishes a port.) Tj ET
+0.92 0.95 0.97 rg 42 293 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 300 Tm (docker logs [name_or_id]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 277 Tm (Displays container logs.) Tj ET
+0.92 0.95 0.97 rg 42 246 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 253 Tm (docker stop [name_or_id]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 230 Tm (Stops a running container.) Tj ET
+0.92 0.95 0.97 rg 42 199 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 206 Tm (docker start [name_or_id]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 183 Tm (Starts an existing stopped container.) Tj ET
+0.92 0.95 0.97 rg 42 152 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 159 Tm (docker rm [name_or_id]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 136 Tm (Removes a stopped container.) Tj ET
+0.92 0.95 0.97 rg 42 105 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 112 Tm (docker rmi [image_name_or_id]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 89 Tm (Removes an image.) Tj ET
+0.12 0.18 0.25 rg BT /F1 9 Tf 1 0 0 1 42 28 Tm (Docker reference     |     1 / 4) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2080 >>
+stream
+0.08 0.16 0.26 rg
+0 738 612 54 re f
+1 1 1 rg BT /F1 13 Tf 1 0 0 1 42 758 Tm (DOCKER  /  QUICK REFERENCE) Tj ET
+0.12 0.18 0.25 rg BT /F1 23 Tf 1 0 0 1 42 708 Tm (Build and manage services) Tj ET
+0.92 0.95 0.97 rg 42 669 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 676 Tm (docker build -t [name]:[tag] .) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 653 Tm (Builds and tags an image using the current directory as the build context.) Tj ET
+0.92 0.95 0.97 rg 42 622 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 629 Tm (docker exec -it [name_or_id] [command]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 606 Tm (Runs an interactive command inside a running container.) Tj ET
+0.92 0.95 0.97 rg 42 575 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 582 Tm (docker-compose up) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 559 Tm (Creates and starts services defined in the Compose file.) Tj ET
+0.92 0.95 0.97 rg 42 528 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 535 Tm (docker-compose down) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 512 Tm (Stops and removes Compose containers and networks.) Tj ET
+0.92 0.95 0.97 rg 42 481 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 488 Tm (docker compose up) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 465 Tm (Current Compose syntax for starting services.) Tj ET
+0.92 0.95 0.97 rg 42 434 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 441 Tm (docker compose down) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 418 Tm (Current Compose syntax for stopping and removing services.) Tj ET
+0.92 0.95 0.97 rg 42 387 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 394 Tm (docker run --help) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 371 Tm (Displays options for docker run.) Tj ET
+0.92 0.95 0.97 rg 42 340 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 347 Tm ([command] --help) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 324 Tm (Displays help for the specified command.) Tj ET
+0.12 0.18 0.25 rg BT /F1 9 Tf 1 0 0 1 42 28 Tm (Docker reference     |     2 / 4) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2117 >>
+stream
+0.08 0.16 0.26 rg
+0 738 612 54 re f
+1 1 1 rg BT /F1 13 Tf 1 0 0 1 42 758 Tm (DOCKER  /  QUICK REFERENCE) Tj ET
+0.12 0.18 0.25 rg BT /F1 23 Tf 1 0 0 1 42 708 Tm (Dockerfile instructions) Tj ET
+0.92 0.95 0.97 rg 42 669 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 676 Tm (FROM ubuntu:18.04) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 653 Tm (Sets the base image for a build stage. The version shown is from the supplied example.) Tj ET
+0.92 0.95 0.97 rg 42 622 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 629 Tm (COPY . /app/) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 606 Tm (Copies files from the build context into the image.) Tj ET
+0.92 0.95 0.97 rg 42 575 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 582 Tm (COPY package.json /app/) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 559 Tm (Copies the specified file into the destination directory.) Tj ET
+0.92 0.95 0.97 rg 42 528 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 535 Tm (COPY src /app/) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 512 Tm (Copies the contents of the source directory into the destination.) Tj ET
+0.92 0.95 0.97 rg 42 481 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 488 Tm (WORKDIR /app) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 465 Tm (Sets the working directory for subsequent instructions.) Tj ET
+0.92 0.95 0.97 rg 42 434 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 441 Tm (RUN npm install) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 418 Tm (Runs npm install during the image build.) Tj ET
+0.92 0.95 0.97 rg 42 387 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 394 Tm (RUN apt-get update && apt-get install -y python3) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 371 Tm (Updates package lists and installs Python during the build.) Tj ET
+0.92 0.95 0.97 rg 42 340 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 347 Tm (CMD ["node", "server.js"]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 324 Tm (Sets the default command for the container.) Tj ET
+0.12 0.18 0.25 rg BT /F1 9 Tf 1 0 0 1 42 28 Tm (Docker reference     |     3 / 4) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 1953 >>
+stream
+0.08 0.16 0.26 rg
+0 738 612 54 re f
+1 1 1 rg BT /F1 13 Tf 1 0 0 1 42 758 Tm (DOCKER  /  QUICK REFERENCE) Tj ET
+0.12 0.18 0.25 rg BT /F1 23 Tf 1 0 0 1 42 708 Tm (Dockerfile instructions continued) Tj ET
+0.92 0.95 0.97 rg 42 669 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 676 Tm (ENTRYPOINT ["executable", "param1", "param2"]) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 653 Tm (Sets the container executable and its default arguments.) Tj ET
+0.92 0.95 0.97 rg 42 622 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 629 Tm (ADD . /app) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 606 Tm (Copies files into the image. ADD also supports local archive extraction and remote) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 593 Tm (sources.) Tj ET
+0.92 0.95 0.97 rg 42 562 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 569 Tm (EXPOSE 8080) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 546 Tm (Documents the intended container port. Publishing requires a runtime port mapping.) Tj ET
+0.92 0.95 0.97 rg 42 515 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 522 Tm (ENV MY_NAME="John Doe") Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 499 Tm (Sets an environment variable.) Tj ET
+0.92 0.95 0.97 rg 42 468 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 475 Tm (VOLUME /myvol) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 452 Tm (Declares a mount point for a volume.) Tj ET
+0.92 0.95 0.97 rg 42 421 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 428 Tm (ARG VERSION=latest) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 405 Tm (Defines a build-time variable with a default value.) Tj ET
+0.92 0.95 0.97 rg 42 374 528 22 re f
+0.12 0.18 0.25 rg BT /F2 9 Tf 1 0 0 1 49 381 Tm (USER myuser) Tj ET
+0.12 0.18 0.25 rg BT /F1 10 Tf 1 0 0 1 49 358 Tm (Sets the user for subsequent build commands and container execution.) Tj ET
+0.12 0.18 0.25 rg BT /F1 9 Tf 1 0 0 1 42 28 Tm (Docker reference     |     4 / 4) Tj ET
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000003537 00000 n 
+0000003673 00000 n 
+0000005805 00000 n 
+0000005942 00000 n 
+0000008112 00000 n 
+0000008250 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+10256
+%%EOF

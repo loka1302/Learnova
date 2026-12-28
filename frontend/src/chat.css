@@ -1,0 +1,21 @@
+.interactive-chat{min-height:490px}
+.interactive-chat .messages{min-height:330px;max-height:62vh}
+.chat-welcome{padding:25px 5px;text-align:center}
+.welcome-icon{width:54px;height:54px;display:grid;place-items:center;margin:0 auto 12px;background:#e0f2e7;color:#176957;border-radius:17px}
+.chat-welcome h2{font-size:25px;letter-spacing:-1px;margin:0}
+.chat-welcome p{color:#61716f;margin:7px 0 22px}
+.starter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;text-align:left}
+.starter{background:#f7faf7;color:#315447;border:1px solid #d9e5dc;display:flex;align-items:flex-start;justify-content:flex-start;text-align:left;padding:13px;gap:10px}
+.starter svg{flex-shrink:0;margin-top:2px}.starter:hover{background:#e5f2eb;color:#145d49}
+.starter b,.starter small{display:block}.starter small{font-weight:400;font-size:12px;margin-top:3px}
+.modern-composer{border:1px solid #b9d3c4;background:#f9fcf9;border-radius:14px;padding:9px;align-items:flex-end}
+.modern-composer textarea{border:0;background:transparent;min-height:54px;max-height:180px;resize:vertical;outline:none}
+.modern-composer button{border-radius:10px;padding:10px}
+.composer-hint{font-size:11px;color:#61716f;margin-top:7px}
+.thinking{display:flex;gap:9px;align-items:center;padding:15px;color:#27634f}
+.pulse-dot{width:10px;height:10px;background:#33876a;border-radius:50%;animation:learnova-pulse 1s infinite alternate}
+@keyframes learnova-pulse{to{opacity:.35;transform:scale(.8)}}
+.copy-message{background:transparent;color:#527363;font-size:11px;padding:3px 7px;border:1px solid #dce5df}
+.copy-message:hover{background:#e5f2eb}
+@media(max-width:760px){.starter-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.pulse-dot{animation:none}}
