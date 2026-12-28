@@ -1,6 +1,6 @@
 # Manual AI quality checks
 
-Run these with Ollama and qwen2.5:3b available. Record the model tag, date and observations. These checks require a real model and a person reviewing the answers.
+Run these with Groq and the configured model available. Record the model tag, date and observations. These checks require a real model and a person reviewing the answers.
 
 | Prompt or task | What to check |
 |---|---|

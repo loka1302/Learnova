@@ -10,8 +10,7 @@ FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
-    DATABASE_URL=sqlite:////data/study.db \
-    OLLAMA_URL=http://host.docker.internal:11434
+    DATABASE_URL=sqlite:////data/study.db
 
 WORKDIR /app
 

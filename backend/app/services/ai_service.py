@@ -1,7 +1,7 @@
 from pathlib import Path
 import httpx
 from fastapi import HTTPException
-from app.core.config import MODEL, OLLAMA_URL
+from app.core.config import GROQ_API_KEY, GROQ_MODEL
 
 PROMPTS = Path(__file__).resolve().parents[1] / "prompts"
 
@@ -9,28 +9,27 @@ def prompt(name: str, level: str = "Beginner") -> str:
     return (PROMPTS / f"{name}_prompt.txt").read_text(encoding="utf-8") + f"\nExplanation level: {level}."
 
 async def generate(system: str, messages: list[dict], structured: bool = False) -> str:
-    payload = {"model": MODEL, "stream": False, "messages": [{"role": "system", "content": system}, *messages]}
+    if not GROQ_API_KEY:
+        raise HTTPException(503, "Groq is not configured. Set GROQ_API_KEY on the backend.")
+    payload = {"model": GROQ_MODEL, "messages": [{"role": "system", "content": system}, *messages]}
     if structured:
-        payload["format"] = "json"
+        payload["response_format"] = {"type": "json_object"}
     try:
-        async with httpx.AsyncClient(timeout=180) as client:
-            response = await client.post(f"{OLLAMA_URL}/api/chat", json=payload)
-            if response.status_code == 404:
-                raise HTTPException(503, f"Model unavailable. Run: ollama pull {MODEL}")
+        async with httpx.AsyncClient(timeout=90) as client:
+            response = await client.post(
+                "https://api.groq.com/openai/v1/chat/completions",
+                headers={"Authorization": f"Bearer {GROQ_API_KEY}"}, json=payload)
+            if response.status_code == 429:
+                raise HTTPException(429, "Groq's usage limit was reached. Please try again later.")
+            if response.status_code in (401, 403):
+                raise HTTPException(503, "Groq could not accept the configured API key.")
             response.raise_for_status()
-            content = response.json().get("message", {}).get("content", "").strip()
+            content = response.json()["choices"][0]["message"]["content"].strip()
             if not content:
                 raise HTTPException(502, "The model returned an empty response. Please retry.")
             return content
-    except (httpx.HTTPError, ValueError, TypeError) as exc:
-        raise HTTPException(503, "Local AI is unavailable. Start Ollama and check the model installation, then retry.") from exc
-
+    except (httpx.HTTPError, ValueError, TypeError, KeyError, IndexError, AttributeError) as exc:
+        raise HTTPException(503, "Groq is unavailable. Please retry or check the backend configuration.") from exc
+    
 async def status():
-    try:
-        async with httpx.AsyncClient(timeout=3) as client:
-            response = await client.get(f"{OLLAMA_URL}/api/tags")
-            response.raise_for_status()
-            names = [m.get("name") for m in response.json().get("models", [])]
-            return {"running": True, "model": MODEL, "installed": MODEL in names}
-    except (httpx.HTTPError, ValueError):
-        return {"running": False, "model": MODEL, "installed": False}
+    return {"running": bool(GROQ_API_KEY), "installed": bool(GROQ_API_KEY), "model": GROQ_MODEL, "provider": "groq"}
